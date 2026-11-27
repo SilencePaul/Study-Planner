@@ -5,11 +5,11 @@ Final Report (README.md)
 
 ## 1. Team Information
 
-|Member | Name | Student Number | Email |
-|------|------|----------------|----------------|
-|1| BINBIN WANG | 1011770460 | binb.wang@mail.utoronto.ca|
-|2| Yiming Liu  | 1011337402 | yimingpaul.liu@mail.utoronto.ca|
-|3| Yalin Tuo | 1006033196 | yalin.tuo@mail.utoronto.ca|
+| Member | Name |
+| --- | --- |
+| 1 | BINBIN WANG |
+| 2 | Yiming Liu |
+| 3 | Yalin Tuo |
 
 ## 2. Motivation
 During the university lives, students are struggling to manage their studying activities, including keeping track of task progress and organizing upcoming assignment deadlines. Traditional calendars or note-taking apps are more like writing down deadline on the paper and do not have features such as integrated study timers, task-based progress tracking, reminder intervals, or meaningful productivity feedback. 
