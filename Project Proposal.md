@@ -3,9 +3,9 @@
 ---
 
 #### Team Members
-- BINBIN WANG (1011770460)
-- Yiming Liu (1011337402)
-- Yalin Tuo (1006033196)
+- BINBIN WANG
+- Yiming Liu
+- Yalin Tuo
   
 ---
 
